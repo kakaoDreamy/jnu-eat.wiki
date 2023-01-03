@@ -133,8 +133,7 @@ github만들고 그룹만들기
 
 ## 디자인
 
-![UI](/Users/seongwon/workspace/project/kakaoDreamy/kakaoDreamy.wiki/UI.jpg)
-![UI.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/55712b95-49ae-422e-8775-c29389889c22/UI.jpg)
+![UI 디자인_초안](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/55712b95-49ae-422e-8775-c29389889c22/UI.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230103%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230103T074802Z&X-Amz-Expires=86400&X-Amz-Signature=bc2feacac111701a39441d79cf4e45167e78daabc9df0d067df58d693aaa5520&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22UI.jpg%22&x-id=GetObject)
 
 ## 기능
 
