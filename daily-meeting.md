@@ -134,6 +134,7 @@ github만들고 그룹만들기
 ## 디자인
 
 ![UI](/Users/seongwon/workspace/project/kakaoDreamy/kakaoDreamy.wiki/UI.jpg)
+![UI.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/55712b95-49ae-422e-8775-c29389889c22/UI.jpg)
 
 ## 기능
 
