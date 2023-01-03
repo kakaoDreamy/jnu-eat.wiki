@@ -1,7 +1,4 @@
-# 카카오 현장실습
-
-
-## 팀 소개
+# kakaoDreamy
 
 - 팀명 : kakaoDreamy
 - 프로젝트명 : 졸업해시냐
