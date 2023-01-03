@@ -4,7 +4,6 @@
 팀장 : 양성원(eggsy)
 팀원 : 김민재(aiden), 오상현(nov), 정혜연(hue), 허재혁(deutan)
 
----
 
 ## Mentoring
 
