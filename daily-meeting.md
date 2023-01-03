@@ -63,7 +63,7 @@ github만들고 그룹만들기
 
 # 1월 3일
 
-### 아이디어
+## 아이디어
 양성원 eggsy
 
 - 기름값 - 1
@@ -117,7 +117,7 @@ github만들고 그룹만들기
 - +a 수강 편람, 수강 분류 리스트
 
 
-### Today to-do-list
+## Today to-do-list
 
 - 노션 만들기 - Aiden
 - 깃헙 만들기 - eggsy
