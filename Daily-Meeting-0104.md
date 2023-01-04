@@ -4,23 +4,31 @@
   - done: 하영드리미 관련 데이터 사용 관련 자료조사, 깃헙 위키 정리
   - to do: api 서버 기획
   - share: 하영드리미 데이터 사용 자료조사 결과
+
 - aiden
+
   - done : figma를 통한 UI 디자인, 회의록 작성
   - to do : 교과목리스트 데이터 정형화
   - share : figma UI 디자인
 
 - hue
-  - done
-  - to do
-  - share
+
+  - done : figma를 통한 UI 디자인, 기획서 작성, 로그인 구현 관련 정보 조사
+  - to do : 개발 표준 정하기, sql 활용법 공부, 졸업학점 계산 관련 로직 관련 자료조사
+  - share : figma UI 디자인, 공동 작업 시 발생하는 issue
+
 - deutan
   - done : figma를 통한 UI 디자인, Readme 수정, 자료 조사(수강 편람 및 수강 리스트)
   - to do : 추가 자료 조사, 개발 환경 조성
   - share : figma UI 디자인
+
 - Nov
-  - done
-  - to do
-  - share
+
+  - done: 자료 조사-분류 기준이 달라진 과목들을 조사
+
+  - to do: 개발 환경 구축, 개발 시 원활한 협업을 진행하기 위해 팀원들과 회의, 각 팀원이 수강한 과목들을  테스트 데이터로 정형화
+
+  - share: x
 
 ## 밋 정리내용 
 
