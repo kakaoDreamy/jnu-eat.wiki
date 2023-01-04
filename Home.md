@@ -1,4 +1,4 @@
-# kakaoDreamy
+# kakaoDreamy (기획안)
 ## 💬 프로젝트 설명
 
 제주대학교 학생들이 자신의 졸업 학점을 계산하는데 어려움을 겪고 있어서 도움을 주고자 웹 사이트를 개발하게 되었습니다. 
@@ -106,3 +106,13 @@ eggsy
 - 테스트 데이터 테이블 생성 -> ~10일
 
 - 로그인 기능 -> 17일~25일
+
+
+
+## 프로토타이핑
+
+![prototyping1](../wiki/prototyping1.jpeg)
+
+![prototyping2](../wiki/prototyping2.jpeg)
+
+![prototyping3](../wiki/prototyping3.jpeg)
