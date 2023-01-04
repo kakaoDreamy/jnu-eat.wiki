@@ -1,5 +1,3 @@
-# Daily meeting 0103
-
 ## 아이디어
 양성원 eggsy
 
