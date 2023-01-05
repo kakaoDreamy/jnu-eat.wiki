@@ -111,8 +111,8 @@ eggsy
 
 ## 프로토타이핑
 
-![prototyping1](../wiki/prototyping1.jpeg)
+![prototyping1](prototyping1.jpeg)
 
-![prototyping2](../wiki/prototyping2.jpeg)
+![prototyping2](prototyping2.jpeg)
 
-![prototyping3](../wiki/prototyping3.jpeg)
+![prototyping3](prototyping3.jpeg)
