@@ -63,7 +63,7 @@ Eggsy
     
     ---
 
-<img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0beaf0ff-f0f2-47e0-8eaf-35534b754a4c/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-01-10_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_4.21.59.png">
+![Untitled](https://user-images.githubusercontent.com/75876669/211567566-412e06d0-bc56-405f-8931-df4b5c6c73cb.png)
 
 사용자 기준
 
@@ -112,10 +112,10 @@ ex)
 
 그 데이터들을 이용하여 식당 분류값을 가져와 리스트 생성
 
-<img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/833cc882-c419-4972-a552-b9664c7cbf54/Untitled.png">
 
 순서도
 
-<img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/77b5f169-d024-4a7d-b308-cb57e93c0727/Untitled.png">
+![Untitled2](https://user-images.githubusercontent.com/75876669/211567622-8a258185-351b-4eae-91b4-e86fd6fe83be.jpg)
 
 테스트화면
+![Untitled3](https://user-images.githubusercontent.com/75876669/211567690-638d18fe-136f-4ff4-a427-9092a93347ea.jpg)
