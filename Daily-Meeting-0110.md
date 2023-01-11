@@ -34,7 +34,7 @@ Eggsy
     - 선택에 있어서 사소한 재미요소를 부여하기위해 룰렛 게임을 이용한 식당 추천
 
 
-기능
+### 기능
 
 - 지도와 룰렛을 동시에 출력
 - 사용자가 위치하는 건물 입력
@@ -113,9 +113,9 @@ ex)
 그 데이터들을 이용하여 식당 분류값을 가져와 리스트 생성
 
 
-순서도
+### 순서도
 
 ![Untitled2](https://user-images.githubusercontent.com/75876669/211567622-8a258185-351b-4eae-91b4-e86fd6fe83be.jpg)
 
-테스트화면
+### 테스트화면
 ![Untitled3](https://user-images.githubusercontent.com/75876669/211567690-638d18fe-136f-4ff4-a427-9092a93347ea.jpg)
